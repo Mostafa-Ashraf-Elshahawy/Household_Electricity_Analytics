@@ -1,0 +1,21 @@
+# Large raw text file (~127 MB exceeds GitHub's 100 MB file limit)
+# Teammates can extract it from data/raw/individual+household+electric+power+consumption.zip
+data/raw/*.txt
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Microsoft Word temporary lock files
+~$*.docx
+~$*.xlsx
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+.env
