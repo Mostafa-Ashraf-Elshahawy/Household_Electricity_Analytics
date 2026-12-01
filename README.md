@@ -4,25 +4,6 @@ A university Data Analytics team project (4 members) analyzing minute-level resi
 
 ---
 
-## Current Project Progress & Team Split
-
-> **Status:** **Requirement 1** is drafted in `documentation/Project_Documentation.docx`. **Requirement 2 (Data Understanding & Quality)** is set up as a starter template in `notebooks/Data_Understanding.ipynb` for **Member 1 (Mostafa)** to complete. Requirements 3–8 are pending.
-
-| # | Assessment Requirement | Weight | Assigned To | Status | Primary Deliverable |
-|---|---|---:|---|---|---|
-| 1 | Problem Definition | 10% |  `documentation/Project_Documentation.docx` (Part 1) |
-| 2 | Data Understanding & Quality | 15% |  | `notebooks/Data_Understanding.ipynb` & Part 2 |
-| 3 | Data Preparation | 15% || `notebooks/Data_Preparation.ipynb`, `data/processed/` |
-| 4 | Analytical Methodology | 15% |  `notebooks/Analytical_Methodology.ipynb` & Part 4 |
-| 5 | EDA & Visualization | 15% |  `notebooks/EDA_Visualization.ipynb`, `visualizations/`, `reports/` |
-| 6 | Results & Interpretation | 15% |  `documentation/Project_Documentation.docx` (Part 6) |
-| 7 | Communication / Storytelling | 10% |  Final presentation & visual storytelling |
-| 8 | Reproducibility / Documentation | 5% | | `README.md`, `requirements.txt`, GitHub repo |
-
-See [`documentation/Team_Task_Distribution.pdf`](documentation/Team_Task_Distribution.pdf) for the full 4-member responsibility breakdown.
-
----
-
 ## Dataset Source & Setup
 
 - **Dataset:** Individual Household Electric Power Consumption (Dataset ID: 235)
