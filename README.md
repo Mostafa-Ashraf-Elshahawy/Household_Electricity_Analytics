@@ -69,7 +69,6 @@ unzip data/raw/individual+household+electric+power+consumption.zip -d data/raw/
 ### Local Jupyter
 ```bash
 pip install -r requirements.txt
-jupyter notebook notebooks/Data_Understanding.ipynb
 ```
 
 ### Google Colab
