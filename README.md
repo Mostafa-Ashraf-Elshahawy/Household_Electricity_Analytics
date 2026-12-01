@@ -10,14 +10,14 @@ A university Data Analytics team project (4 members) analyzing minute-level resi
 
 | # | Assessment Requirement | Weight | Assigned To | Status | Primary Deliverable |
 |---|---|---:|---|---|---|
-| 1 | Problem Definition | 10% | Member 2 (`[Friend 1]`) | Drafted | `documentation/Project_Documentation.docx` (Part 1) |
-| 2 | Data Understanding & Quality | 15% | **Member 1 (Mostafa)** | **In Progress (To Do)** | `notebooks/Data_Understanding.ipynb` & Part 2 |
-| 3 | Data Preparation | 15% | Member 3 (`[Friend 2]`) | Pending | `notebooks/Data_Preparation.ipynb`, `data/processed/` |
-| 4 | Analytical Methodology | 15% | Member 3 (`[Friend 2]`) | Pending | `notebooks/Analytical_Methodology.ipynb` & Part 4 |
-| 5 | EDA & Visualization | 15% | Member 4 (`[Friend 3]`) | Pending | `notebooks/EDA_Visualization.ipynb`, `visualizations/`, `reports/` |
-| 6 | Results & Interpretation | 15% | Member 2 (`[Friend 1]`) | Pending | `documentation/Project_Documentation.docx` (Part 6) |
-| 7 | Communication / Storytelling | 10% | **Whole Team (All 4)** | Pending | Final presentation & visual storytelling |
-| 8 | Reproducibility / Documentation | 5% | **Whole Team (All 4)** | Ongoing | `README.md`, `requirements.txt`, GitHub repo |
+| 1 | Problem Definition | 10% |  `documentation/Project_Documentation.docx` (Part 1) |
+| 2 | Data Understanding & Quality | 15% |  | `notebooks/Data_Understanding.ipynb` & Part 2 |
+| 3 | Data Preparation | 15% || `notebooks/Data_Preparation.ipynb`, `data/processed/` |
+| 4 | Analytical Methodology | 15% |  `notebooks/Analytical_Methodology.ipynb` & Part 4 |
+| 5 | EDA & Visualization | 15% |  `notebooks/EDA_Visualization.ipynb`, `visualizations/`, `reports/` |
+| 6 | Results & Interpretation | 15% |  `documentation/Project_Documentation.docx` (Part 6) |
+| 7 | Communication / Storytelling | 10% |  Final presentation & visual storytelling |
+| 8 | Reproducibility / Documentation | 5% | | `README.md`, `requirements.txt`, GitHub repo |
 
 See [`documentation/Team_Task_Distribution.pdf`](documentation/Team_Task_Distribution.pdf) for the full 4-member responsibility breakdown.
 
