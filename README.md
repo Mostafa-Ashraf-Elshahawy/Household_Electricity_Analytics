@@ -4,6 +4,25 @@ A university Data Analytics team project (4 members) analyzing minute-level resi
 
 ---
 
+## Current Project Progress & Team Split
+
+> **Status:** **Requirement 1** is drafted in `documentation/Project_Documentation.docx`. **Requirement 2 (Data Understanding & Quality)** is set up as a starter template in `notebooks/Data_Understanding.ipynb` for **Member 1 (Mostafa)** to complete. **Requirement 5 (EDA & Visualization)** is completed by **Member 4 (Kareem Alaa)** in `notebooks/EDA_Visualization.ipynb`, `visualizations/`, `reports/`, and Part 5 of `documentation/Project_Documentation.docx`. Requirements 3, 4, 6, 7, and 8 are pending/ongoing.
+
+| # | Assessment Requirement | Weight | Assigned To | Status | Primary Deliverable |
+|---|---|---:|---|---|---|
+| 1 | Problem Definition | 10% | Member 2 (`[Friend 1]`) | Drafted | `documentation/Project_Documentation.docx` (Part 1) |
+| 2 | Data Understanding & Quality | 15% | **Member 1 (Mostafa)** | **In Progress (To Do)** | `notebooks/Data_Understanding.ipynb` & Part 2 |
+| 3 | Data Preparation | 15% | Member 3 (`[Friend 2]`) | Pending | `notebooks/Data_Preparation.ipynb`, `data/processed/` |
+| 4 | Analytical Methodology | 15% | Member 3 (`[Friend 2]`) | Pending | `notebooks/Analytical_Methodology.ipynb` & Part 4 |
+| 5 | EDA & Visualization | 15% | **Member 4 (Kareem Alaa)** | **Completed** | `notebooks/EDA_Visualization.ipynb`, `visualizations/`, `reports/EDA_Interactive_Dashboard.html`, `reports/EDA_Visual_Report.md`, & Part 5 |
+| 6 | Results & Interpretation | 15% | Member 2 (`[Friend 1]`) | Pending | `documentation/Project_Documentation.docx` (Part 6) |
+| 7 | Communication / Storytelling | 10% | **Whole Team (All 4)** | Pending | Final presentation & visual storytelling |
+| 8 | Reproducibility / Documentation | 5% | **Whole Team (All 4)** | Ongoing | `README.md`, `requirements.txt`, GitHub repo |
+
+See [`documentation/Team_Task_Distribution.pdf`](documentation/Team_Task_Distribution.pdf) for the full 4-member responsibility breakdown.
+
+---
+
 ## Dataset Source & Setup
 
 - **Dataset:** Individual Household Electric Power Consumption (Dataset ID: 235)
@@ -33,7 +52,7 @@ unzip data/raw/individual+household+electric+power+consumption.zip -d data/raw/
 │   ├── Data_Understanding.ipynb  # Requirement 2 starter notebook
 │   └── EDA_Visualization.ipynb   # Requirement 5 EDA & visualization notebook
 ├── documentation/
-│   ├── Project_Documentation.docx  # Editable academic Word report (Cover, TOC, Part 1 + Part 2 template, Part 5 added)
+│   ├── Project_Documentation.docx  # Editable academic Word report (Cover, TOC, Part 1 + Part 2 template, Part 5 completed)
 │   ├── Team_Task_Distribution.pdf  # 4-member task split & workflow guide
 │   └── references/           # Official assessment PDF and reference materials
 ├── reports/                  # Final analytical reports, dashboards, or slides
@@ -57,14 +76,16 @@ unzip data/raw/individual+household+electric+power+consumption.zip -d data/raw/
 ### Local Jupyter
 ```bash
 pip install -r requirements.txt
+jupyter notebook notebooks/Data_Understanding.ipynb
 ```
 
 ### Reproduce Requirement 5 (EDA, Charts & Interactive Dashboard)
 ```bash
 python src/eda_pipeline.py
 python src/build_dashboard.py
+jupyter notebook notebooks/EDA_Visualization.ipynb
 ```
-Then open `reports/EDA_Interactive_Dashboard.html` in any web browser or run `notebooks/EDA_Visualization.ipynb`.
+Or open `reports/EDA_Interactive_Dashboard.html` directly in any web browser.
 
 ### Google Colab
 1. Upload the notebook from `notebooks/` to Google Colab.
