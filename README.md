@@ -30,18 +30,20 @@ unzip data/raw/individual+household+electric+power+consumption.zip -d data/raw/
 │   ├── raw/                  # Immutable original UCI dataset (.zip tracked, .txt git-ignored)
 │   └── processed/            # Cleaned and transformed datasets (Requirement 3)
 ├── notebooks/
+│   ├── Data_Understanding.ipynb  # Requirement 2 starter notebook
 │   └── EDA_Visualization.ipynb   # Requirement 5 EDA & visualization notebook
 ├── documentation/
-│   ├── Project_Documentation.docx  # Editable academic Word report (Part 1 + Part 5 populated)
+│   ├── Project_Documentation.docx  # Editable academic Word report (Cover, TOC, Part 1 + Part 2 template, Part 5 added)
 │   ├── Team_Task_Distribution.pdf  # 4-member task split & workflow guide
 │   └── references/           # Official assessment PDF and reference materials
-├── reports/                  # Final analytical reports & interactive dashboard
-│   ├── EDA_Interactive_Dashboard.html  # Standalone offline interactive dashboard (filters, KPIs, drill-down)
-│   ├── EDA_Visual_Report.md            # Organized Markdown visual summary report
+├── reports/                  # Final analytical reports, dashboards, or slides
+│   ├── EDA_Interactive_Dashboard.html  # Requirement 5 standalone interactive dashboard (filters, KPIs, drill-down)
+│   ├── EDA_Visual_Report.md            # Requirement 5 organized visual summary report
 │   └── eda_dashboard_data.json         # Pre-aggregated multi-dimensional dashboard dataset
-├── visualizations/           # Exported 300 DPI diagnostic and EDA figures (01–08)
+├── visualizations/           # Exported diagnostic and EDA figures
+│   └── 01–08_*.png           # Requirement 5 publication-grade EDA charts (300 DPI)
 ├── src/                      # Reusable Python helper scripts/modules
-│   ├── eda_pipeline.py       # Data loader, statistical audit, charts & JSON exporter
+│   ├── eda_pipeline.py       # Data loader, statistical audit, EDA charts & JSON exporter
 │   └── build_dashboard.py    # Compiles standalone HTML interactive dashboard
 ├── .gitignore
 ├── README.md
@@ -52,9 +54,13 @@ unzip data/raw/individual+household+electric+power+consumption.zip -d data/raw/
 
 ## How to Run Locally or in Google Colab
 
-### Local Jupyter / CLI
+### Local Jupyter
 ```bash
 pip install -r requirements.txt
+```
+
+### Reproduce Requirement 5 (EDA, Charts & Interactive Dashboard)
+```bash
 python src/eda_pipeline.py
 python src/build_dashboard.py
 ```
